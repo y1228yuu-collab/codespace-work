@@ -1,0 +1,10 @@
+{
+  "name": "OriginAI",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "OriginAI API",
+      "onAutoForward": "notify"
+    }
+  }
+}

@@ -6,11 +6,15 @@ RUN apk add --no-cache \
     curl \
     git \
     openssh-client \
+    openssh-server \
     sudo \
     shadow \
     libstdc++ \
     libgcc \
-    tzdata
+    tzdata \
+    qemu-system-x86 \
+    qemu-img \
+    && ssh-keygen -A
 
 ENV LANG=C.UTF-8
 

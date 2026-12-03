@@ -4,6 +4,7 @@
     "dockerfile": "Dockerfile"
   },
   "remoteUser": "root",
+  "postStartCommand": "mkdir -p /run/sshd && /usr/sbin/sshd",
   "forwardPorts": [8080, 5900],
   "portsAttributes": {
     "8080": {

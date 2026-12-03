@@ -1,9 +1,17 @@
 {
-  "name": "OriginAI",
-  "forwardPorts": [8080],
+  "name": "Alpine Codespace",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "root",
+  "forwardPorts": [8080, 5900],
   "portsAttributes": {
     "8080": {
       "label": "OriginAI API",
+      "onAutoForward": "notify"
+    },
+    "5900": {
+      "label": "VNC",
       "onAutoForward": "notify"
     }
   }

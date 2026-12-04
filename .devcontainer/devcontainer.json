@@ -1,5 +1,5 @@
 {
-  "name": "Alpine Codespace",
+  "name": "Debian 13 ReactOS",
   "build": {
     "dockerfile": "Dockerfile"
   },
@@ -11,7 +11,7 @@
       "onAutoForward": "notify"
     },
     "5900": {
-      "label": "VNC",
+      "label": "ReactOS VNC",
       "onAutoForward": "notify"
     }
   }

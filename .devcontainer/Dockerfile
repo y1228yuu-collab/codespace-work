@@ -1,6 +1,9 @@
-FROM alpine:3.24.2
+FROM debian:trixie-slim
 
-RUN apk add --no-cache \
+ENV DEBIAN_FRONTEND=noninteractive
+ENV LANG=C.UTF-8
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
     bash \
     ca-certificates \
     curl \
@@ -8,15 +11,14 @@ RUN apk add --no-cache \
     openssh-client \
     openssh-server \
     sudo \
-    shadow \
-    libstdc++ \
-    libgcc \
+    procps \
+    iproute2 \
+    util-linux \
     tzdata \
     qemu-system-x86 \
-    qemu-img \
-    && ssh-keygen -A
-
-ENV LANG=C.UTF-8
+    qemu-utils \
+    unzip \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspaces/codespace-work
 
